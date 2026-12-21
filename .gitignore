@@ -1,0 +1,20 @@
+# your private stuff
+keys.env
+settings.json
+# made while rendering
+__pycache__/
+bounce/clips/*/
+!bounce/clips/.keep
+bounce/out/
+# Chrome's temporary profiles while drawing
+tmp/
+cast_lineup.png
+*.log
+
+# your own recording notes
+FILMING_NOTES.md
+
+# local tooling
+.venv/
+.pytest_cache/
+.DS_Store

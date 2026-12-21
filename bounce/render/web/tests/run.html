@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>web tests</title>
+<script type="importmap">
+{"imports": {"three": "../vendor/three/three.module.js", "three/addons/": "../vendor/three/addons/"}}
+</script>
+<script type="module">
+import { runAll } from './harness.js';
+
+window.testLog = [];
+window.addEventListener('error', (e) => window.testLog.push('error: ' + e.message));
+window.addEventListener('unhandledrejection', (e) => window.testLog.push('rejection: ' + e.reason));
+
+const files = (new URLSearchParams(location.search).get('files') || '').split(',').filter(Boolean);
+try {
+  for (const f of files) await import('./' + f);
+  window.testResults = await runAll();
+} catch (e) {
+  window.testResults = { passed: [], failed: [{ name: 'loading test files', error: String((e && e.stack) || e) }] };
+}
+</script>

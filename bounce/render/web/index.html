@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Town Story Engine renderer</title>
+<style>html, body { margin: 0; padding: 0; overflow: hidden; background: #000; } canvas { display: block; }</style>
+<script>
+// Errors while the page starts (a script that fails to load or run), so render.py can say what went wrong.
+window.tseErrors = [];
+window.addEventListener('error', (e) => {
+  const src = e.target && e.target.src;
+  window.tseErrors.push(e.message || (src ? 'could not load ' + src : 'unknown error'));
+}, true);
+window.addEventListener('unhandledrejection', (e) => window.tseErrors.push(String((e.reason && e.reason.message) || e.reason)));
+</script>
+<script type="importmap">
+{"imports": {"three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/"}}
+</script>
+<script type="module" src="./main.js"></script>

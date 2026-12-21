@@ -1,0 +1,12 @@
+{
+  "voice": {
+    "narrator": "classic",
+    "provider": "edge",
+    "speed": 1.1,
+    "edge_voice": "en-US-AndrewNeural",
+    "kokoro_voice": "am_puck",
+    "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "browser": "",
+  "render_jobs": 3
+}

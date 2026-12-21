@@ -1,0 +1,9 @@
+{
+  "use": "market, street market, stalls, shopping street, vendors, bazaar, fruit stand, buying and selling",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-20, -6, 20, 6],
+  "lanes": [[-60, 3.5, 60, 3.5], [-60, -3.5, 60, -3.5]],
+  "spots": [[-26, -5, 10], [-12, -5.5, -20], [14, -5, 20], [28, -5.5, -10]]
+}
