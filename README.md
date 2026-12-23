@@ -1,119 +1,134 @@
 # town-story-engine-threejs
 
-Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
-Blocky characters in real Roblox clothing, bouncy animation, a narrator, one-word captions, fast cuts. You
-describe the idea; **Claude writes it, stages it, voices it and renders it** on your own computer.
+**Italiano** | [English](README.en.md)
 
-This is a three.js version of [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine), the free
-MIT-licensed project by CocajolaOffical. The original draws its pictures with Blender; this one draws them inside
-Google Chrome or Microsoft Edge, so there is no 3D program to install. The story engine, the animation and the
-characters come from the original.
+> Dal creatore di **[Opsent](https://getopsent.com/it)**: controlla gratis se il tuo sito è in regola, usa l'AI senza darle i dati degli utenti e falle leggere la legge vera prima di rispondere.
 
-**Added in this version**
-- A lighter setup: no Blender, only a web browser you probably already have.
-- Free, fast narrators that run on your own computer, plus Italian ones.
-- New places: a market street, a stadium, a whole town from above (day and night) and a castle square.
-- Armor, robes, swords, a dragon, a horse and other animals.
-- Body parts that grow, big crowds, on-screen counters, posters, glowing footprints and spooky looks.
-- A guide and 50 ideas for funnier scripts, and a check that warns when nobody moves.
+Crea video **"In this town..."** ("In questa città..."): gli Shorts verticali in stile Roblox dove una regola assurda
+comanda un'intera città. Personaggi a blocchi con veri vestiti Roblox, animazioni elastiche, un narratore,
+sottotitoli di una parola e tagli veloci. Tu racconti l'idea; **Claude scrive la storia, prepara le scene, registra
+la voce e crea il video** sul tuo computer.
 
-![The 33 characters that come with it](assets/cast_lineup.jpg)
+Questa è la versione three.js di [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine), il
+progetto gratuito con licenza MIT di CocajolaOffical. L'originale disegna le immagini con Blender; questa versione le
+disegna dentro Google Chrome o Microsoft Edge, quindi non devi installare nessun programma 3D. Il motore delle storie,
+le animazioni e i personaggi vengono dall'originale.
 
-**Cost:** everything is free except Claude. You need a **Claude Pro plan** (or higher) to use Claude Code. Voices,
-music, Chrome and all the tools are free.
+**Cosa c'è in più in questa versione**
+- Installazione più leggera: niente Blender, solo un browser che probabilmente hai già.
+- Narratori gratuiti e veloci che girano sul tuo computer, anche in italiano.
+- Nuovi luoghi: una via del mercato, uno stadio, una città intera vista dall'alto (di giorno e di notte) e la piazza
+  di un castello.
+- Armature, tuniche, spade, un drago, un cavallo e altri animali.
+- Parti del corpo che crescono, grandi folle, contatori sullo schermo, manifesti, impronte luminose e atmosfere da
+  brivido.
+- Una guida e 50 idee per storie più divertenti, e un controllo che avvisa quando nessuno si muove.
 
----
+![I 33 personaggi inclusi](assets/cast_lineup.jpg)
 
-## Start here (about 15 minutes, no coding)
-
-New to all of this? **[TUTORIAL.md](TUTORIAL.md)** walks through every click, with what you'll see at each step.
-
-### 1. Get Claude
-
-1. Get a Claude plan at **https://claude.ai** (Pro or higher includes Claude Code).
-2. Install the **Claude desktop app**: **https://claude.ai/download**, and sign in.
-
-### 2. Get this folder
-
-1. On this GitHub page, click the green **Code** button, then **Download ZIP**.
-2. Open your Downloads, right-click the ZIP, click **Extract All**, and put it somewhere easy, like your Desktop.
-
-### 3. Open it in Claude
-
-1. In the Claude app, click **Code** (top left).
-2. Choose this folder (the one with `README.md` in it) as your project folder.
-3. Type: **`set me up`** and press Enter.
-
-Claude checks your computer and installs what's missing: Python packages, FFmpeg (glues picture and sound
-together) and **Google Chrome** (the free web browser; our program uses it in the background to draw the
-video, and if you already have Chrome or Microsoft Edge there is nothing to install). It explains each step and tells you if you
-need to click anything. Then it makes a short **test video** so you know it all works.
-
-### 4. Make videos
-
-Just talk to Claude:
-
-- *"Make a video: in this town, every time you lie, your nose grows."*
-- *"Give me 3 video ideas."*
-- *"Here's my script: ..."* (it uses your words exactly)
-- *"Make a new character: a gym coach with a beard."*
-
-Your finished video appears at `bounce/clips/<name>/out.mp4` (1080x1920, ready for Shorts / TikTok / Reels).
+**Quanto costa:** è tutto gratis tranne Claude. Ti serve un piano **Claude Pro** (o superiore) per usare Claude Code.
+Voci, musica, Chrome e tutti gli strumenti sono gratuiti.
 
 ---
 
-## Free vs paid options
+## Inizia da qui (circa 15 minuti, senza scrivere codice)
 
-| part | free option (default) | other options |
+Non hai mai fatto niente del genere? **[TUTORIAL.md](TUTORIAL.md)** (in inglese) ti guida clic per clic e ti dice cosa
+vedrai a ogni passo.
+
+### 1. Prendi Claude
+
+1. Attiva un piano Claude su **https://claude.ai** (Pro o superiore include Claude Code).
+2. Installa l'**app desktop di Claude**: **https://claude.ai/download**, e accedi.
+
+### 2. Scarica questa cartella
+
+1. In questa pagina GitHub clicca il pulsante verde **Code**, poi **Download ZIP**.
+2. Apri i Download. Su Windows clicca lo ZIP con il tasto destro e scegli **Estrai tutto**; su Mac fai doppio clic.
+   Metti la cartella in un posto comodo, per esempio sul Desktop.
+
+### 3. Aprila in Claude
+
+1. Nell'app di Claude clicca **Code** (in alto a sinistra).
+2. Scegli questa cartella (quella con dentro `README.md`) come cartella del progetto.
+3. Scrivi **`set me up`** e premi Invio. Puoi parlare con Claude anche in italiano: *"installa tutto"*.
+
+Claude controlla il tuo computer e installa quello che manca: i pacchetti Python, FFmpeg (unisce immagini e suono) e
+**Google Chrome** (il browser gratuito che il programma usa in background per disegnare il video; se hai già Chrome o
+Microsoft Edge non c'è niente da installare). Ti spiega ogni passo e ti dice se devi cliccare qualcosa. Alla fine crea
+un breve **video di prova**, così sai che funziona tutto.
+
+### 4. Crea i tuoi video
+
+Parla con Claude normalmente:
+
+- *"Fai un video: in questa città, ogni volta che dici una bugia ti cresce il naso."*
+- *"Dammi 3 idee per un video."*
+- *"Ecco il mio testo: ..."* (usa esattamente le tue parole)
+- *"Crea un nuovo personaggio: un allenatore con la barba."*
+
+Il narratore predefinito parla inglese. Se vuoi il video in italiano, dillo: *"fallo in italiano, con la voce
+italiana"*.
+
+Il video finito si trova in `bounce/clips/<nome>/out.mp4` (1080x1920, pronto per Shorts, TikTok e Reels).
+
+---
+
+## Opzioni gratuite e a pagamento
+
+| parte | opzione gratuita (predefinita) | altre opzioni |
 |---|---|---|
-| the brain (script, staging) | (needs Claude Pro) | Claude API key also works in Claude Code |
-| voice | **Classic narrator** (Kokoro): free, offline, runs on your computer | **Microsoft voices** via edge-tts: free, no account · **ElevenLabs**: best quality, free plan ~10 min/month, then paid |
-| music | a soft background bed is made for you | drop any instrumental in `audio/music.mp3` (free: YouTube Audio Library, pixabay.com/music) |
-| drawing the video | **Google Chrome** or **Microsoft Edge** (free web browsers) | |
-| characters | 33 included; mix and match into new ones | any Roblox item with a free Roblox API key ([CHARACTERS.md](CHARACTERS.md)) |
+| il cervello (storia e scene) | (serve Claude Pro) | in Claude Code funziona anche una chiave API di Claude |
+| voce | **Narratore classico** (Kokoro): gratis, senza internet, gira sul tuo computer | **Voci Microsoft** con edge-tts: gratis, senza account. **ElevenLabs**: la qualità migliore, piano gratuito di circa 10 minuti al mese, poi a pagamento |
+| musica | un sottofondo leggero creato per te | metti una base strumentale in `audio/music.mp3` (gratis: YouTube Audio Library, pixabay.com/music) |
+| disegno del video | **Google Chrome** o **Microsoft Edge** (browser gratuiti) | |
+| personaggi | 33 inclusi, da combinare per crearne di nuovi | qualsiasi oggetto Roblox con una chiave API Roblox gratuita ([CHARACTERS.md](CHARACTERS.md)) |
 
-Change the voice in `settings.json` (Claude can do it for you: *"use a girl's voice"*, *"switch to Kokoro"*, *"use the classic narrator"*).
-Keys you add (ElevenLabs, Roblox) go in `keys.env`, which never leaves your computer.
+La voce si cambia in `settings.json`, e può farlo Claude per te: *"usa una voce femminile"*, *"passa a Kokoro"*, *"usa
+il narratore classico"*. Le chiavi che aggiungi (ElevenLabs, Roblox) vanno in `keys.env`, un file che resta sul tuo
+computer.
 
-**This project never asks for your Roblox password or browser cookie.** If any tool asks for your `.ROBLOSECURITY`
-cookie, don't give it: that's how accounts get stolen.
+**Questo progetto non chiede mai la tua password di Roblox né i cookie del browser.** Se uno strumento ti chiede il
+cookie `.ROBLOSECURITY`, non darglielo: è così che rubano gli account.
 
-## What your computer needs
+## Cosa serve al computer
 
-- Windows 10/11 or a Mac (Linux works too). This version was tested on a Mac; the original was made on Windows 11.
-- About 2 GB free space (this folder + videos).
-- Any normal computer works; a graphics card makes rendering faster. A 60-second video takes roughly 5-30 minutes
-  to render in full quality, depending on the computer.
-- Internet once, to download the free voice (about 350 MB).
+- Windows 10/11 o un Mac (funziona anche su Linux). Questa versione è stata provata su Mac; l'originale è nato su
+  Windows 11.
+- Circa 2 GB di spazio libero (questa cartella più i video).
+- Va bene un computer normale; con una scheda grafica il video si crea più in fretta. Per un video di 60 secondi in
+  piena qualità servono circa 5-30 minuti, a seconda del computer.
+- Internet una volta, per scaricare la voce gratuita (circa 350 MB).
 
-## For the curious: doing it by hand
+## Per i curiosi: fare tutto a mano
 
-Claude runs these for you, but you can too:
+Questi comandi li lancia Claude per te, ma puoi usarli anche tu:
 
 ```
-python setup_check.py --fix                         install / check everything
-python make_video.py demo                           test video -> bounce/clips/demo/out.mp4
+python setup_check.py --fix                         installa e controlla tutto
+python make_video.py demo                           video di prova -> bounce/clips/demo/out.mp4
 python make_video.py new my_video --text "In this town, ..."
-# write bounce/clips/my_video/plan.json  (format: top of bounce/tools/plan_story.py; example: examples/demo)
-python make_video.py voice my_video --target 30     narration + word timings
-python make_video.py check my_video                 fix every problem it lists
-python make_video.py preview my_video               quick look
-python make_video.py final my_video                 full quality
+# scrivi bounce/clips/my_video/plan.json  (formato: all'inizio di bounce/tools/plan_story.py; esempio: examples/demo)
+python make_video.py voice my_video --target 30     voce e tempi delle parole
+python make_video.py check my_video                 correggi tutti i problemi che elenca
+python make_video.py preview my_video               anteprima veloce
+python make_video.py final my_video                 qualità piena
 ```
 
-How it works: `plan.json` says, for each sentence, where it happens, who stands where and what they do on which
-word. The engine animates it with spring physics, picks camera shots, adds extras, footsteps and effects, and
-Chrome draws it in the background. Details: [bounce/STORY_PIPELINE.md](bounce/STORY_PIPELINE.md).
+Come funziona: `plan.json` dice, per ogni frase, dove succede, chi sta dove e cosa fa su quale parola. Il motore anima
+tutto con una fisica a molle, sceglie le inquadrature, aggiunge comparse, passi ed effetti, e Chrome disegna il video
+in background. I dettagli (in inglese) sono in [bounce/STORY_PIPELINE.md](bounce/STORY_PIPELINE.md).
 
-## Problems?
+## Problemi?
 
-Tell Claude what happened (*"it says Google Chrome was not found"*). The `setup` skill knows the usual fixes. Or run
-`python setup_check.py` and read the `[MISSING]` lines.
+Racconta a Claude cosa è successo (*"dice che non trova Google Chrome"*): conosce le soluzioni più comuni. Oppure lancia
+`python setup_check.py` e leggi le righe con `[MISSING]`.
 
-## License
+## Licenza
 
-The code and docs are MIT licensed (see [LICENSE](LICENSE)): use them, change them, make money with your videos.
-Included third-party assets keep their own terms: Roblox avatar items and models belong to Roblox and their
-creators (bundled so the tool works out of the box; use them under Roblox's terms); sound effects are from Kenney
-(CC0) and BigSoundBank (free, don't resell the raw sounds), see `assets/sfx/LICENSES.md`; ground textures are
-ambientCG (CC0); fonts Fredoka and Montserrat are SIL Open Font License. Not affiliated with Roblox.
+Il codice e i documenti hanno licenza MIT (vedi [LICENSE](LICENSE)): usali, modificali e guadagna con i tuoi video.
+I materiali di terzi inclusi mantengono le loro condizioni. Gli oggetti e i modelli degli avatar Roblox appartengono a
+Roblox e ai loro creatori: sono inclusi perché tutto funzioni subito, e vanno usati secondo le condizioni di Roblox.
+Gli effetti sonori sono di Kenney (CC0) e BigSoundBank (gratuiti, ma non rivendere i suoni originali), vedi
+`assets/sfx/LICENSES.md`. Le texture del terreno sono di ambientCG (CC0). I font Fredoka e Montserrat hanno licenza SIL
+Open Font License. Progetto non affiliato a Roblox.
