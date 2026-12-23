@@ -2,7 +2,7 @@
 
 **Italiano** | [English](README.en.md)
 
-> Dal creatore di **[Opsent](https://getopsent.com/it)**: controlla gratis se il tuo sito è in regola, usa l'AI senza darle i dati degli utenti e falle leggere la legge vera prima di rispondere.
+> Dal creatore di **[Opsent](https://getopsent.com/it?utm_source=github&utm_medium=referral&utm_campaign=town-story-engine&utm_content=readme-it)**: controlla gratis se il tuo sito è in regola, usa l'AI senza darle i dati degli utenti e falle leggere la legge vera prima di rispondere.
 
 Crea video **"In this town..."** ("In questa città..."): gli Shorts verticali in stile Roblox dove una regola assurda
 comanda un'intera città. Personaggi a blocchi con veri vestiti Roblox, animazioni elastiche, un narratore,

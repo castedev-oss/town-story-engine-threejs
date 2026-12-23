@@ -2,7 +2,7 @@
 
 [Italiano](README.md) | **English**
 
-> From the maker of **[Opsent](https://getopsent.com/en)**: check free whether your website follows the law, use AI without giving it your users' data, and have it read the real law before it answers.
+> From the maker of **[Opsent](https://getopsent.com/en?utm_source=github&utm_medium=referral&utm_campaign=town-story-engine&utm_content=readme-en)**: check free whether your website follows the law, use AI without giving it your users' data, and have it read the real law before it answers.
 
 Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
 Blocky characters in real Roblox clothing, bouncy animation, a narrator, one-word captions, fast cuts. You
