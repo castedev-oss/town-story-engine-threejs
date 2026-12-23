@@ -30,6 +30,8 @@ music, Chrome and all the tools are free.
 
 ## Start here (about 15 minutes, no coding)
 
+**[Open the guide with pictures and example videos](https://www.caste.work/in-this-town?utm_source=github&utm_medium=referral&utm_campaign=town-story-engine&utm_content=readme-en)** (the page is in Italian).
+
 New to all of this? **[TUTORIAL.en.md](TUTORIAL.en.md)** walks through every click, with what you'll see at each step.
 
 ### 1. Get Claude

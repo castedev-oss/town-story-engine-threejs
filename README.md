@@ -33,6 +33,8 @@ Voci, musica, Chrome e tutti gli strumenti sono gratuiti.
 
 ## Inizia da qui (circa 15 minuti, senza scrivere codice)
 
+**[Apri la guida con immagini e video di esempio](https://www.caste.work/in-this-town?utm_source=github&utm_medium=referral&utm_campaign=town-story-engine&utm_content=readme-it)**: è il modo più semplice per iniziare.
+
 Non hai mai fatto niente del genere? **[TUTORIAL.md](TUTORIAL.md)** ti guida clic per clic e ti dice cosa vedrai a
 ogni passo.
 
