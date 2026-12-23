@@ -30,7 +30,7 @@ music, Chrome and all the tools are free.
 
 ## Start here (about 15 minutes, no coding)
 
-New to all of this? **[TUTORIAL.md](TUTORIAL.md)** walks through every click, with what you'll see at each step.
+New to all of this? **[TUTORIAL.en.md](TUTORIAL.en.md)** walks through every click, with what you'll see at each step.
 
 ### 1. Get Claude
 

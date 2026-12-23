@@ -1,151 +1,163 @@
-# Tutorial: from nothing to your first video
+# Tutorial: da zero al tuo primo video
 
-Follow these steps in order. Each one says **what to do** and **what you'll see**. The whole thing takes about
-20-30 minutes, and most of that is waiting.
+**Italiano** | [English](TUTORIAL.en.md)
 
-**You need:** a Windows or Mac computer, internet, and a Claude Pro plan (or higher).
+> Dal creatore di **[Opsent](https://getopsent.com/it?utm_source=github&utm_medium=referral&utm_campaign=town-story-engine&utm_content=tutorial-it)**: controlla gratis se il tuo sito è in regola, usa l'AI senza darle i dati degli utenti e falle leggere la legge vera prima di rispondere.
 
----
+Segui i passi in ordine. Ognuno ti dice **cosa fare** e **cosa vedrai**. In tutto servono circa 20-30 minuti, e per la
+maggior parte del tempo devi solo aspettare.
 
-## Part 1: Get Claude (5 min)
+**Ti serve:** un computer Windows o Mac, internet e un piano Claude Pro (o superiore).
 
-**Step 1. Get a Claude plan**
-- Go to **claude.ai**, sign up or log in, and pick **Pro** (or higher). Pro includes Claude Code, which is what
-  runs this.
-
-**Step 2. Install the Claude app**
-- Go to **claude.ai/download** and download the app for your computer.
-- Open the file and install it like any other app. Then open it and sign in.
-
-You'll see the Claude app with a chat box.
+> I pulsanti qui sotto hanno il nome inglese. Se il tuo computer o la tua app sono in italiano, tra parentesi trovi
+> il nome che potresti vedere.
 
 ---
 
-## Part 2: Get this project (2 min)
+## Parte 1: prendi Claude (5 minuti)
 
-**Step 3. Download it**
-- Go to the GitHub page for this project (link in the video description).
-- Click the green **Code** button, then **Download ZIP**.
+**Passo 1. Attiva un piano Claude**
+- Vai su **claude.ai**, registrati o accedi, e scegli **Pro** (o superiore). Pro include Claude Code, che è quello che
+  fa funzionare tutto.
 
-**Step 4. Unzip it**
-- Open your **Downloads** folder.
-- Right-click the ZIP file, then click **Extract All**, then **Extract**. (On Mac, just double-click it.)
-- Drag the folder that appears onto your **Desktop** so it's easy to find.
+**Passo 2. Installa l'app di Claude**
+- Vai su **claude.ai/download** e scarica l'app per il tuo computer.
+- Apri il file e installala come qualsiasi altra app. Poi aprila e accedi.
 
-You'll see a folder with files like `README.md`, `make_video.py` and a folder called `assets`.
-
-> Tip: if you open the folder and there's another folder inside with the same name, use the inside one, the one
-> that has `README.md` in it.
+Vedrai l'app di Claude con uno spazio per scrivere.
 
 ---
 
-## Part 3: Set it up (10-20 min, mostly waiting)
+## Parte 2: scarica il progetto (2 minuti)
 
-**Step 5. Open the folder in Claude**
-- In the Claude app, click **Code** (near the top left).
-- Choose a folder for your project and pick the **town-story-engine-threejs** folder on your Desktop.
+**Passo 3. Scaricalo**
+- Vai sulla pagina GitHub di questo progetto (il link è nella descrizione del video).
+- Clicca il pulsante verde **Code**, poi **Download ZIP**.
 
-You'll see a new session in that folder, with a message box at the bottom.
+**Passo 4. Estrai lo ZIP**
+- Apri la cartella **Download**.
+- Clicca il file ZIP con il tasto destro, poi **Extract All** (Estrai tutto), poi **Extract** (Estrai). Su Mac basta
+  un doppio clic.
+- Trascina la cartella che compare sul **Desktop**, così la ritrovi facilmente.
 
-**Step 6. Ask Claude to set you up**
-- Type: **`set me up`** and press **Enter**.
+Vedrai una cartella con file come `README.md` e `make_video.py`, e una cartella chiamata `assets`.
 
-Claude says hi and starts checking your computer. You'll see it list things like Python, FFmpeg and Chrome, each
-with **OK** or **MISSING**.
-
-**Step 7. Say yes when Claude asks**
-Claude asks your permission before it runs things on your computer. When you see a box asking to **allow** a
-command, click **Allow** (or "Yes"). This happens a few times.
-
-Claude installs what's missing for you:
-- **Python packages:** small helper tools (about 1 minute).
-- **FFmpeg:** glues the picture and the sound into a video (about 1 minute).
-- **Google Chrome:** the free web browser. Our program uses it in the background to draw the video. If you
-  already have Chrome or Microsoft Edge, there's nothing to install.
-
-If Windows pops up **"Do you want to allow this app to make changes to your device?"**, click **Yes**.
-
-> **If Claude says "close Claude and open it again":** that's normal right after installing something. Close the
-> Claude app completely, open it again, open the same folder (Step 5), and type **`continue setup`**.
-
-**Step 8. Pick a voice**
-Claude asks which narrator voice you want:
-- **Classic narrator:** free, the fast viral voice (one 350 MB download, then it works without internet). *Pick this one
-  if you're not sure.*
-- **Microsoft voice:** free, no account, needs internet.
-- **ElevenLabs:** the most realistic voices; free plan with about 10 minutes a month, then paid.
-
-Just answer in the chat, like *"the free one"* or *"a girl's voice"*.
-
-**Step 9. The test video**
-Claude makes a short test video to check everything works. It takes 1-5 minutes.
-
-When it's done, Claude tells you: **YOUR TEST VIDEO IS READY** and where it is:
-`town-story-engine-threejs` > `bounce` > `clips` > `demo` > **`out.mp4`**
-
-Open it! It's a 10-second clip: Leo falls over every time someone says his name.
-
-**Setup is done. You only do Part 3 once.**
+> Consiglio: se dentro la cartella ce n'è un'altra con lo stesso nome, usa quella interna, cioè quella che contiene
+> `README.md`.
 
 ---
 
-## Part 4: Make your own video
+## Parte 3: prepara tutto (10-20 minuti, quasi solo attesa)
 
-**Step 10. Tell Claude your idea**
-Type something like:
+**Passo 5. Apri la cartella in Claude**
+- Nell'app di Claude clicca **Code** (in alto a sinistra).
+- Scegli la cartella del progetto: è quella sul Desktop il cui nome inizia con **town-story-engine-threejs**.
 
-> Make a 45 second video: In this town, every time you lie, your nose grows.
+Vedrai una nuova sessione in quella cartella, con lo spazio per scrivere in basso.
 
-Or:
-- *"Give me 3 video ideas"*: Claude pitches ideas and you pick one.
-- *"Here's my script: ..."*: paste your own script, and Claude uses your exact words.
+**Passo 6. Chiedi a Claude di preparare tutto**
+- Scrivi **`set me up`** e premi **Invio**. Va bene anche in italiano: *"installa tutto"*.
 
-**Step 11. Approve the script**
-Claude writes the script and shows it to you. Read it and answer:
-- *"Looks good, make it"*, or
-- *"Make the ending funnier"* / *"Use Mia instead of Zoe"*, or anything else you want changed.
+Claude ti saluta e inizia a controllare il computer. Vedrai un elenco con cose come Python, FFmpeg e Chrome, ognuna con
+**OK** (c'è) o **MISSING** (manca).
 
-**Step 12. Wait while Claude builds it**
-Claude does everything itself and tells you what it's doing:
-1. Picks the characters and places.
-2. Plans every shot.
-3. Makes the narrator voice.
-4. Checks for problems (people overlapping, faces hidden...) and fixes them.
-5. Makes a quick preview and looks at it.
-6. Draws the full-quality video. **This is the slow part: about 5-30 minutes** depending on the length and your
+**Passo 7. Dai il permesso quando Claude lo chiede**
+Claude chiede il permesso prima di lanciare qualcosa sul tuo computer. Quando compare un riquadro che chiede di
+autorizzare un comando, clicca **Allow** (Consenti) oppure "Yes" (Sì). Succede alcune volte.
+
+Claude installa per te quello che manca:
+- **Pacchetti Python:** piccoli strumenti di supporto (circa 1 minuto).
+- **FFmpeg:** unisce le immagini e il suono in un video (circa 1 minuto).
+- **Google Chrome:** il browser gratuito. Il programma lo usa in background per disegnare il video. Se hai già Chrome o
+  Microsoft Edge, non c'è niente da installare.
+
+Se Windows chiede **"Vuoi consentire a questa app di apportare modifiche al dispositivo?"**, clicca **Sì**.
+
+> **Se Claude ti dice di chiuderlo e riaprirlo:** è normale subito dopo un'installazione. Chiudi del tutto l'app di
+> Claude, riaprila, apri la stessa cartella (Passo 5) e scrivi **`continue setup`**.
+
+**Passo 8. Scegli una voce**
+Claude ti chiede quale narratore vuoi:
+- **Narratore classico:** gratis, la voce veloce dei video virali, in inglese (scarichi 350 MB una volta sola, poi
+  funziona senza internet). *Se non sai quale scegliere, prendi questa.*
+- **Voce Microsoft:** gratis, senza account, serve internet.
+- **ElevenLabs:** le voci più realistiche; piano gratuito con circa 10 minuti al mese, poi a pagamento.
+
+Rispondi nella chat con parole normali, per esempio *"quella gratis"* o *"una voce femminile"*. Se vuoi fare video in
+italiano, scrivi *"una voce italiana"*.
+
+**Passo 9. Il video di prova**
+Claude crea un breve video per controllare che funzioni tutto. Ci vogliono da 1 a 5 minuti.
+
+Alla fine ti avvisa che il video di prova è pronto e ti dice dove si trova:
+la cartella del progetto > `bounce` > `clips` > `demo` > **`out.mp4`**
+
+Aprilo! È un video di 10 secondi, in inglese: Leo cade ogni volta che qualcuno dice il suo nome.
+
+**La preparazione è finita. La Parte 3 si fa una volta sola.**
+
+---
+
+## Parte 4: crea il tuo video
+
+**Passo 10. Racconta la tua idea a Claude**
+Scrivi qualcosa come:
+
+> Fai un video di 45 secondi: in questa città, ogni volta che dici una bugia ti cresce il naso.
+
+Oppure:
+- *"Dammi 3 idee per un video"*: Claude propone delle idee e tu ne scegli una.
+- *"Ecco il mio testo: ..."*: incolla il tuo testo, e Claude usa esattamente le tue parole.
+
+Vuoi che il video parli italiano? Aggiungi *"in italiano, con la voce italiana"*.
+
+**Passo 11. Approva il testo**
+Claude scrive la storia e te la mostra. Leggila e rispondi:
+- *"Va bene, fallo"*, oppure
+- *"Rendi il finale più divertente"*, *"Usa Mia al posto di Zoe"*, o qualsiasi altra cosa tu voglia cambiare.
+
+**Passo 12. Aspetta mentre Claude lo crea**
+Claude fa tutto da solo e ti dice a che punto è:
+1. Sceglie i personaggi e i luoghi.
+2. Prepara ogni inquadratura.
+3. Crea la voce del narratore.
+4. Cerca i problemi (persone sovrapposte, facce nascoste...) e li corregge.
+5. Crea un'anteprima veloce e la guarda.
+6. Disegna il video in piena qualità. **È la parte lenta: circa 5-30 minuti**, a seconda della durata e del tuo
    computer.
 
-Keep clicking **Allow** when it asks.
+Continua a cliccare **Allow** (Consenti) quando te lo chiede.
 
-**Step 13. Get your video**
-Claude tells you where it is: `bounce` > `clips` > `<your video's name>` > **`out.mp4`**.
-It's 1080x1920 (vertical), ready to upload to YouTube Shorts, TikTok or Reels.
+**Passo 13. Prendi il tuo video**
+Claude ti dice dove si trova: `bounce` > `clips` > `<nome del tuo video>` > **`out.mp4`**.
+È in 1080x1920 (verticale), pronto da caricare su YouTube Shorts, TikTok o Reels.
 
-> Claude can see the pictures but can't hear the sound, so **listen to it yourself**. If something sounds off,
-> just tell Claude.
-
----
-
-## Extras (just ask Claude)
-
-| you want... | type this |
-|---|---|
-| a new character | *"Make a new character: a gym coach with a beard and a red shirt"* |
-| to see all characters | *"Show me the characters"* (or open `assets/cast_lineup.jpg`) |
-| a different narrator | *"Use a deeper voice"* / *"Use a British voice"* / *"Switch to Kokoro"* |
-| your own music | Download a free instrumental (YouTube Audio Library or pixabay.com/music), then *"Add this music to my video"* and tell Claude where the file is |
-| a change to a finished video | *"Make the first shot closer"*, *"Change the last line to..."* |
+> Claude vede le immagini ma non può sentire l'audio, quindi **ascoltalo tu**. Se qualcosa suona male, basta
+> dirglielo.
 
 ---
 
-## If something goes wrong
+## Extra (basta chiedere a Claude)
 
-Tell Claude what happened in normal words (*"it says Google Chrome was not found"*). It knows the usual fixes.
-
-| problem | fix |
+| vuoi... | scrivi così |
 |---|---|
-| Claude doesn't know the commands, or acts like it's in the wrong place | You opened the wrong folder. Open the one with `README.md` inside (Step 5). |
-| "Google Chrome was not found" after installing it | Close the Claude app completely, open it again, and type *"continue setup"*. |
-| "No voice could be made" | Check your internet, or say *"switch to the Kokoro voice"*. |
-| The computer gets really slow while rendering | Say *"render with fewer jobs"* (Claude sets `render_jobs` to 1). |
-| It asks for your Roblox password or cookie | **It never should. Never give those to anyone.** For Roblox clothes, use the free API key in CHARACTERS.md. |
+| un nuovo personaggio | *"Crea un nuovo personaggio: un allenatore con la barba e la maglia rossa"* |
+| vedere tutti i personaggi | *"Mostrami i personaggi"* (oppure apri `assets/cast_lineup.jpg`) |
+| un altro narratore | *"Usa una voce più profonda"* / *"Usa una voce italiana"* / *"Passa a Kokoro"* |
+| la tua musica | Scarica una base strumentale gratuita (YouTube Audio Library o pixabay.com/music), poi *"Aggiungi questa musica al mio video"* e di' a Claude dove si trova il file |
+| cambiare un video già finito | *"Avvicina la prima inquadratura"*, *"Cambia l'ultima frase in..."* |
+
+---
+
+## Se qualcosa va storto
+
+Racconta a Claude cosa è successo con parole normali (*"dice che non trova Google Chrome"*). Conosce le soluzioni più
+comuni.
+
+| problema | soluzione |
+|---|---|
+| Claude non conosce i comandi, o sembra nel posto sbagliato | Hai aperto la cartella sbagliata. Apri quella che contiene `README.md` (Passo 5). |
+| Compare "Google Chrome was not found" anche se l'hai installato | Chiudi del tutto l'app di Claude, riaprila e scrivi *"continue setup"*. |
+| Compare "No voice could be made" (nessuna voce creata) | Controlla internet, oppure scrivi *"passa alla voce Kokoro"*. |
+| Il computer diventa lentissimo mentre crea il video | Scrivi *"usa meno processi per il rendering"* (Claude imposta `render_jobs` a 1). |
+| Ti chiede la password o il cookie di Roblox | **Non deve succedere mai. Non darli a nessuno.** Per i vestiti Roblox usa la chiave API gratuita spiegata in CHARACTERS.md. |

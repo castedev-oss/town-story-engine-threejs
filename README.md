@@ -33,8 +33,8 @@ Voci, musica, Chrome e tutti gli strumenti sono gratuiti.
 
 ## Inizia da qui (circa 15 minuti, senza scrivere codice)
 
-Non hai mai fatto niente del genere? **[TUTORIAL.md](TUTORIAL.md)** (in inglese) ti guida clic per clic e ti dice cosa
-vedrai a ogni passo.
+Non hai mai fatto niente del genere? **[TUTORIAL.md](TUTORIAL.md)** ti guida clic per clic e ti dice cosa vedrai a
+ogni passo.
 
 ### 1. Prendi Claude
 
